@@ -1,4 +1,4 @@
-## Mihir Menon
+## Mihir
 
 DevOps & Cloud Engineer based in Leicester, UK — building reproducible AWS infrastructure with Terraform, containers, and passwordless CI/CD.
 
